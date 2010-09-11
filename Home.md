@@ -3,9 +3,8 @@
 This plugin is created using Grails 1.3.4 and gives your application the ability to dynamically change the config properties as defined in **Config.groovy**.
 
 This plugin is useful in situations where you need to make run-time changes in the behavior of your application through config properties.
-Ex:- Suppose you want to control the e-mail sending functionality of your app through a config property, say 'sendMail', then while your app is up and running you can configure its value to **true/false** to either start or stop the mail sending functionality.
 
-**NOTE: You need not redeploy or restart your application after making the config property changes through this plugin. **
+**NOTE: You need not re-deploy or restart your application after making the config property changes through this plugin. **
 
 ###Features###
 
@@ -20,16 +19,16 @@ Ex:- Suppose you want to control the e-mail sending functionality of your app th
 
 ###User Guide###
 
-1. Install the plugin using the following command:
+1. Install the plugin using the following command: grails install-plugin dynamic-config (The plugin is yet to be released.)
 
-2. The plugin provides a domain class named **ConfigProperty.groovy**. 
-
-3. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find the CRUD to  create, edit or delete the config properties.
-
-4. In the CRUD, you can also create an already existing config property as defined in Config.groovy and this plugin will overwrite the property value in Config.groovy. 
-
-**IMPORTANT: Please make sure to keep the URL protected so that no one from outside can hit it and change the config properties of your app. One of the ways to do is to use Grails Filters to make sure that the user is logged in or an authorized one.**
+2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find the CRUD to  create, edit or delete all of the config properties present in Config.groovy. 
 
 It is as simple as this :-)
+
+**IMPORTANT: In the current version, no security feature is implemented. You shall have a firewall to protect your application against unauthorized access.**
+
+
+Please feel free to come up with new enhancements or suggestions and e-mail us at **aman@intelligrape.com**.
+
 
 
