@@ -25,8 +25,7 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 It is as simple as this :-)
 
-**IMPORTANT: In the current version, no security feature is implemented. You shall have a firewall to protect your application against unauthorized access.**
-
+**IMPORTANT: In the current version, no security feature is implemented. You need to protect access to configProperty controller using a Grails Filter or whatever other security mechanism that you use in your application to manage access.**
 
 Please feel free to come up with new enhancements or suggestions and e-mail us at **aman@intelligrape.com**.
 
