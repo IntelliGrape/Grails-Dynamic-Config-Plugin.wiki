@@ -2,7 +2,7 @@
 
 This plugin is created using Grails 1.3.4 and gives your application the ability to dynamically change the config properties as defined in **Config.groovy**.
 
-This plugin is useful in situations where you need to make run-time changes in the behavior of your application through config properties.
+This plugin is useful in situations where you need to make run-time changes in the behavior of your application through config properties. The plugin creates a single domain class named **ConfigProperty**.
 
 **NOTE: You need not re-deploy or restart your application after making the config property changes through this plugin. **
 
@@ -14,7 +14,7 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 * Supports various data types as values for the config property (Integer, Boolean, String, Float, Long, Double).
 
-* Persists config properties in the database at the time of bootstrap. The properties are persisted ONLY if there is no already persisted object of ConfigProperty domain class.
+* Persists config properties in the database at the time of bootstrap. The properties are persisted ONLY if there is no already persisted object of ConfigProperty domain class (used by the plugin).
 
 
 ###User Guide###
@@ -31,13 +31,13 @@ It is as simple as this :-)
 
 Please feel free to come up with new enhancements or suggestions and e-mail us at **aman@intelligrape.com**.
 
-**FAQs**:
+###FAQs:###
 
 **Ques**: I am getting the following error on application starup after I iinstall the plugin : 
 
-```ruby
+```text
 org.hibernate.DuplicateMappingException: duplicate import: ConfigProperty refers to both com.myapp.ConfigProperty and 
 org.grails.plugins.dynamicConfig.ConfigProperty (try using auto-import="false")
 ```
 
-**Ans**: The plugin uses the domain class ConfigProperty, so if your application uses the domain class with the same name, either rename your domain class or change its database mapping.
+**Ans**: The plugin uses the domain class **ConfigProperty**, so if your application uses the domain class with the same name, either rename your domain class or change its database mapping.
