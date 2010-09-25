@@ -31,5 +31,13 @@ It is as simple as this :-)
 
 Please feel free to come up with new enhancements or suggestions and e-mail us at **aman@intelligrape.com**.
 
+**FAQs**:
 
+**Ques**: I am getting the following error on application starup after I iinstall the plugin : 
 
+```ruby
+org.hibernate.DuplicateMappingException: duplicate import: ConfigProperty refers to both com.myapp.ConfigProperty and 
+org.grails.plugins.dynamicConfig.ConfigProperty (try using auto-import="false")
+```
+
+**Ans**: The plugin uses the domain class ConfigProperty, so if your application uses the domain class with the same name, either rename your domain class or change its database mapping.
