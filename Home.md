@@ -14,16 +14,18 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 * Supports various data types as values for the config property (Integer, Boolean, String, Float, Long, Double).
 
-* Persists config properties in the database.
+* Persists config properties in the database at the time of bootstrap. The properties are persisted ONLY if there is no already persisted object of ConfigProperty domain class.
 
 
 ###User Guide###
 
-1. Install the plugin using the following command: grails install-plugin dynamic-config (The plugin is yet to be released.)
+1. Install the plugin using the following command: grails install-plugin http://github.com/IntelliGrape/Grails-Dynamic-Config-Plugin/raw/master/grails-dynamic-config-0.1.zip
 
 2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find the CRUD to  create, edit or delete all of the config properties present in Config.groovy. 
 
 It is as simple as this :-)
+
+**DISCLAIMER**: As of now, the plugin DOES NOT support the persistence of List as well as Closure values from the Config.groovy, though the persistence of List values is planned to be supported soon. 
 
 **IMPORTANT: In the current version, no security feature is implemented. You need to protect access to configProperty controller using a Grails Filter or whatever other security mechanism that you use in your application to manage access.**
 
