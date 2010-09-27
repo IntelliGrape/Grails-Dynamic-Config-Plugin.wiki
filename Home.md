@@ -25,11 +25,19 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 It is as simple as this :-)
 
-**DISCLAIMER**: As of now, the plugin DOES NOT support the persistence of List as well as Closure values from the Config.groovy, though the persistence of List values is planned to be supported soon. 
+**KNOWN ISSUES**: 
+
+1. Do not use suffix 'l' at the end of long values. This will make the value considered as String.
+
+2. Values ending-with single-quote(') do not get persisted / updated.
+
+3. Values containing tripple-quotes(''') do not get persisted / updated.
+
+4. As of now, the plugin DOES NOT support the persistence of List as well as Closure values from the Config.groovy, though the persistence of List values is planned to be supported soon. 
 
 **IMPORTANT: In the current version, no security feature is implemented. You need to protect access to configProperty controller using a Grails Filter or whatever other security mechanism that you use in your application to manage access.**
 
-Please feel free to come up with new enhancements or suggestions and e-mail us at **aman@intelligrape.com**.
+Please feel free to come up with new enhancements or suggestions. Reach me at **aman@intelligrape.com**.
 
 ###FAQs:###
 
