@@ -14,7 +14,11 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 * Supports various data types as values for the config property (Integer, Boolean, String, Float, Long, Double).
 
-* Persists config properties in the database at the time of bootstrap. The properties are persisted ONLY if there is no already persisted object of ConfigProperty domain class (used by the plugin).
+* Persists config properties in the database at the time of bootstrap if there is no already persisted object of ConfigProperty domain class (used by the plugin), else it updates the config map values from the database.
+
+* Use url /myapp/configProperty/updateConfigMapToDB to persist current map values into the database.
+
+* Use url /myapp/configProperty/updateConfigMapFromDB to update current map values from the database.
 
 
 ###User Guide###
