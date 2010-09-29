@@ -16,9 +16,9 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 * Persists config properties in the database at the time of bootstrap if there is no already persisted object of ConfigProperty domain class (used by the plugin), else it updates the config map values from the database.
 
-* Use url /myapp/configProperty/updateConfigMapToDB to persist current map values into the database.
+* Use url **/myapp/configProperty/updateConfigMapToDB** to persist current map values into the database.
 
-* Use url /myapp/configProperty/updateConfigMapFromDB to update current map values from the database.
+* Use url **/myapp/configProperty/updateConfigMapFromDB** to update current map values from the database.
 
 
 ###User Guide###
@@ -54,7 +54,7 @@ Please feel free to come up with new enhancements or suggestions. Reach me at **
 
 1. Fixed bug related to updating config map from database on bootstrap. 
  
-1. Added two helper urls /myapp/configProperty/updateConfigMapToDB & /myapp/configProperty/updateConfigMapFromDB
+1. Added two helper urls **/myapp/configProperty/updateConfigMapToDB** & **/myapp/configProperty/updateConfigMapFromDB**
 
 
 
