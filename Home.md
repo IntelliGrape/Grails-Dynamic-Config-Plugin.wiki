@@ -39,6 +39,21 @@ It is as simple as this :-)
 
 Please feel free to come up with new enhancements or suggestions. Reach me at **aman@intelligrape.com**.
 
+###RELEASES:###
+
+**0.1**  
+
+1. First Release
+
+
+**0.2** 
+
+1. Fixed bug related to updating config map from database on bootstrap. 
+ 
+1. Added two helper urls /myapp/configProperty/updateConfigMapToDB & /myapp/configProperty/updateConfigMapFromDB
+
+
+
 ###FAQs:###
 
 **Ques**: I am getting the following error on application starup after I iinstall the plugin : 
