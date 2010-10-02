@@ -29,7 +29,7 @@ This plugin is useful in situations where you need to make run-time changes in t
 grails install-plugin dynamic-config
 </pre>
 
-2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find the CRUD to  create, edit or delete all of the config properties present in Config.groovy. 
+2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find user interface to  create, edit or delete all of the config properties present in Config.groovy. 
 
 It is as simple as this :-)
 
