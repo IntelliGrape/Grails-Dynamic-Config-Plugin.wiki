@@ -23,7 +23,11 @@ This plugin is useful in situations where you need to make run-time changes in t
 
 ###User Guide###
 
-1. Install the plugin using the following command:** grails install-plugin http://github.com/IntelliGrape/Grails-Dynamic-Config-Plugin/raw/master/grails-dynamic-config-0.1.zip**
+1. Install the plugin using the following command:
+
+<pre>
+grails install-plugin dynamic-config
+</pre>
 
 2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find the CRUD to  create, edit or delete all of the config properties present in Config.groovy. 
 
