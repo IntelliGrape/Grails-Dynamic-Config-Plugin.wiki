@@ -72,3 +72,17 @@ org.grails.plugins.dynamicConfig.ConfigProperty (try using auto-import="false")
 ```
 
 **Ans**: The plugin uses the domain class **ConfigProperty**, so if your application uses the domain class with the same name, either rename your domain class or change its database mapping.
+
+***
+**Ques**: This plugin is using several depreciated library's and functions. Are there any know problems with later versions of Grails?: 
+
+```text
+???
+```
+
+***
+**Ques**: This plugin appears to not have been updated since Grails 1.3.4 (now a very old version). Is there any interest in it being maintained/updated? (Or are there now better ways to do this?): 
+
+```text
+???
+```
