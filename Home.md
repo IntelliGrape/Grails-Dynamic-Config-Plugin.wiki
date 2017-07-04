@@ -4,9 +4,9 @@ This plugin is created using Grails 1.3.4 and gives your application the ability
 
 This plugin is useful in situations where you need to make run-time changes in the behavior of your application through config properties. The plugin creates a single domain class named **ConfigProperty**.
 
-**NOTE: You need not re-deploy or restart your application after making the config property changes through this plugin. **
+> NOTE: You need not redeploy or restart your application after making the config property changes through this plugin.
 
-###Features###
+### Features ###
 
 * Dynamic (on-the-run) changes to your Config properties.
 
@@ -21,7 +21,7 @@ This plugin is useful in situations where you need to make run-time changes in t
 * Use url **/myapp/configProperty/updateConfigMapFromDB** to update current map values from the database.
 
 
-###User Guide###
+### User Guide ###
 
 1. Install the plugin using the following command:
 
@@ -29,7 +29,7 @@ This plugin is useful in situations where you need to make run-time changes in t
 grails install-plugin dynamic-config
 </pre>
 
-2. To use the plugin just goto the URL: <application-path>/<application-name>/configProperty, where you will find user interface to  create, edit or delete all of the config properties present in Config.groovy. 
+2. To use the plugin just go to the URL: <application-path>/<application-name>/configProperty, where you will find user interface to create, edit or delete all of the config properties present in Config.groovy. 
 
 It is as simple as this :-)
 
@@ -43,11 +43,11 @@ It is as simple as this :-)
 
 4. As of now, the plugin DOES NOT support the persistence of List as well as Closure values from the Config.groovy, though the persistence of List values is planned to be supported soon. 
 
-**IMPORTANT: In the current version, no security feature is implemented. You need to protect access to configProperty controller using a Grails Filter or whatever other security mechanism that you use in your application to manage access.**
+> IMPORTANT: In the current version, no security feature is implemented. You need to protect access to the configProperty controller using a Grails Filter or whatever other security mechanisms that you use in your application to manage access. 
 
 Please feel free to come up with new enhancements or suggestions. Reach me at **aman@intelligrape.com**.
 
-###RELEASES:###
+### RELEASES: ###
 
 **0.1**  
 
@@ -62,9 +62,9 @@ Please feel free to come up with new enhancements or suggestions. Reach me at **
 
 
 
-###FAQs:###
+### FAQs: ###
 
-**Ques**: I am getting the following error on application starup after I iinstall the plugin : 
+**Ques**: I am getting the following error on application starup after I install the plugin : 
 
 ```text
 org.hibernate.DuplicateMappingException: duplicate import: ConfigProperty refers to both com.myapp.ConfigProperty and 
@@ -80,7 +80,6 @@ org.grails.plugins.dynamicConfig.ConfigProperty (try using auto-import="false")
 ???
 ```
 
-***
 **Ques**: This plugin appears to not have been updated since Grails 1.3.4 (now a very old version). Is there any interest in it being maintained/updated? (Or are there now better ways to do this?): 
 
 ```text
